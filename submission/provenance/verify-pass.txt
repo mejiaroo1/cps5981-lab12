@@ -1,0 +1,7 @@
+Verification succeeded (exit code 0)
+  artifact digest : sha256:4be9211d85eec9c1f1da0dfdd2257e2bb9f04585ee1e3d66c6758f2192b5aa24
+  predicate       : https://slsa.dev/provenance/v1
+  signed by       : https://github.com/mejiaroo1/cps5981-lab12/.github/workflows/release.yml@refs/heads/main
+  source          : https://github.com/mejiaroo1/cps5981-lab12 @ ae49a16e5905bbf59b8b93e62f0bc82e5866b7bc
+  build run       : https://github.com/mejiaroo1/cps5981-lab12/actions/runs/49959992510/attempts/1
+  issuer          : https://token.actions.githubusercontent.com
