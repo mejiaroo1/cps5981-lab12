@@ -1,0 +1,4 @@
+# Historic findings, listed only after the secret was revoked.
+# 2026-12-16: DEPLOY_TOKEN from config/app.env. Revoked at its issuer; replaced by the
+# "production" environment secret (rotated value). It remains in history, so it is treated as exposed.
+6ab44eab2161272f02a43d41fc8e9839495fbc4d:config/app.env:generic-api-key:5
